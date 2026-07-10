@@ -37,5 +37,13 @@ public class Program2 {
             departmentDao.update(dep);
         System.out.println("Update completed!");
 
+        System.out.println("=== TEST 4: seller delete =====");
+
+        System.out.println("Insert Id for delete:");
+        int id = sc.nextInt();
+        departmentDao.deleteById(id);
+        System.out.println("Delete completed");
+
+
     }
 }
